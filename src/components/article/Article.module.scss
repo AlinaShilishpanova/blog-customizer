@@ -4,17 +4,31 @@
 	justify-content: center;
 	align-items: center;
 	row-gap: 24px;
-	max-width: var(--container-width, auto);
+	box-sizing: border-box;
+	width: 100%;
+	max-width: var(--container-width, 948px);
 	margin: 0 auto;
-	padding: 72px 0 144px;
+	padding: 90px 0 144px;
+}
+
+.textContent {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 1600px;
+	padding: 0 var(--text-padding, 0);
 }
 
 .titleDescription {
-	max-width: 550px;
+	max-width: 684px;
 }
 
 .image {
 	width: 100%;
-	height: auto;
+	height: 1000px;
 	margin-top: 26px;
+	object-fit: cover;
+	object-position: center;
 }
